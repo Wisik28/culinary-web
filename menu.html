@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Kuliner Indonesia</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/makanan-tradisional-indonesia.jpg" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner"
+            class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <h1 class="text-primary m-0"><i class="fa fa-utensils me-3"></i>Kuliner Indonesia</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0 pe-4">
+                        <a href="index.html" class="nav-item nav-link">Beranda</a>
+                        <a href="menu.html" class="nav-item nav-link active">Katalog Kuliner</a>
+                        <a href="about.html" class="nav-item nav-link">Tentang Kami</a>
+                        <a href="contact.html" class="nav-item nav-link">Kontak Admin</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-xxl py-5 bg-dark hero-header mb-5">
+                <div class="container text-center my-5 pt-5 pb-4">
+                    <h1 class="display-3 text-white mb-3 animated slideInDown">Jelajahi Kekayaan Kuliner Indonesia</h1>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Menu Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="tab-content">
+                        <div id="tab-1" class="tab-pane fade show p-0 active">
+                            <div class="row g-4">
+
+                                <!-- katalog makanan -->
+                                <h2 class="mb-3">Makanan Tradisional</h2>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/rendang.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Rendang</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Minangkabau yang merupakan olahan
+                                                daging yang dimasak lama dengan santan dan rempah hingga kering. Bahan:
+                                                Daging sapi, santan, lengkuas, serai, dan cabai.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/gudeg.webp" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Gudeg</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Yogyakarta yang terbuat dari nasi
+                                                yang dimasak dengan gudeg (kacang hijau) dan rempah-rempah. Bahan: Nasi,
+                                                gudeg, santan, dan rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/pempek.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Pempek</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Palembang yang terbuat dari ikan yang
+                                                dibuat dengan tepung dan ditambahkan bahan seperti gula, garam, dan
+                                                rempah-rempah. Bahan: Ikan, tepung beras, gula, garam, dan
+                                                rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/sate-madura.jpeg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Sate Madura</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Madura yang terbuat dari daging ayam
+                                                yang dipotong-potong dan dibakar dengan bumbu kacang. Bahan: Daging
+                                                ayam, bumbu kacang, dan rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/papeda.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Papeda</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Sulawesi Selatan yang terbuat dari
+                                                tepung beras dan gula. Bahan: Tepung beras, gula, dan
+                                                rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/rawon.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Rawon</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Jawa Timur yang terbuat dari daging
+                                                sapi yang dimasak dengan bumbu kacang dan rempah-rempah. Bahan: Daging
+                                                sapi, bumbu kacang, dan rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/soto-betawi.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Soto Betawi</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Betawi yang terbuat dari daging sapi,
+                                                kuah kaldu, dan bumbu rempah-rempah. Bahan: Daging sapi, kuah kaldu, dan
+                                                rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/ayam-betutu.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Ayam Betutu</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Bali yang terbuat dari ayam yang
+                                                dimasak dengan bumbu rempah-rempah. Bahan: Ayam, bumbu
+                                                rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/coto-makassar.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Coto Makassar</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Makassar yang terbuat dari daging
+                                                sapi, kuah kaldu, dan bumbu rempah-rempah. Bahan: Daging sapi, kuah
+                                                kaldu, dan rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/nasi-liwet.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Nasi Liwet</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Bali yang terbuat dari nasi yang
+                                                dimasak dengan santan dan bumbu rempah-rempah. Bahan: Nasi, santan, dan
+                                                rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/bika-ambon.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Bika Ambon</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Medan yang terbuat dari tepung beras,
+                                                santan, dan bumbu rempah-rempah. Bahan: Tepung beras, santan, dan
+                                                rempah-rempah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/sate-klatak.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Sate Klatak</span>
+                                            </h5>
+                                            <small class="fst-italic">Makanan khas Yogyakarta yang terbuat dari daging
+                                                kambing yang ditusuk menggunakan ruji kemudian dibakar di atas bara,
+                                                bumbu rempah-rempah, dan sambal. Bahan: Daging kambing, bumbu
+                                                rempah-rempah, dan sambal.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- </div> -->
+
+
+
+                                <!-- Minuman -->
+                                <div class="py-5"></div>
+                                <h2 class="mb-3">Minuman Tradisional</h2>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/bir-pletok.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Bir Pletok</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman penghangat tubuh berasal dari Jakarta yang
+                                                tidak mengandung alkohol. Bahan: Jahe, kayu secang (warna merah),
+                                                pandan, dan sereh.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/wedang-ronde.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Wedang Ronde</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman hangat yang berasal dari Jawa Tengah
+                                                dengan bola ketan berisi kacang. Bahan: Air jahe hangat, bola-bola
+                                                tepung ketan, kacang tanah, dan kolang-kaling.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/es-dawet.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Es Dawet</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman segar asal Banjarnegara dengan aroma
+                                                pandan yang khas. Bahan: Tepung beras (cendol), santan, dan gula merah
+                                                cair.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/es-pisang-ijo.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Es Pisang Ijo</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman ini berasal dari Makassar, terbuat dari
+                                                pisang yang dibalut adonan hijau segar. Bahan: Pisang raja, tepung
+                                                terigu (kulit hijau), bubur sumsum, es batu, dan sirup merah.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/bajigur.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Bajigur</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman tradisional masyarakat Sunda untuk udara
+                                                dingin. Bahan: Santan, gula aren, kopi hitam, dan sedikit jahe.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/bandrek.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Bandrek</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman tradisional Jawa Barat yang sedikit lebih
+                                                pedas dan hangat daripada bajigur. Bahan: Jahe merah, gula aren, kayu
+                                                manis, dan cengkeh.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/sekoteng.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Sekoteng</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman jahe asal Jawa Tengah yang biasanya dijual
+                                                malam hari. Bahan: Air jahe, kacang hijau, potongan roti tawar, dan
+                                                pacar cina.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/es-oyen.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Es Oyen</span>
+                                            </h5>
+                                            <small class="fst-italic">Es campur khas Bandung Jawa Barat yang sangat
+                                                populer. Bahan: Alpukat, nangka, kelapa muda, pacar cina, dan susu
+                                                kental manis.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/wedang-uwuh.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Wedang Uwuh</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman unik asal Yogyakarta yang sangat diminati
+                                                berbagai kalangan. Namanya berarti "minuman sampah" karena tampilannya
+                                                yang penuh rempah kering. Bahan: Kayu secang, jahe, kayu manis, cengkeh,
+                                                dan gula batu.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/es-teler.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Es Teler</span>
+                                            </h5>
+                                            <small class="fst-italic">Minuman tradisional Jawa Tengah yang diciptakan
+                                                pertama kali pada tahun 80-an. Bahan: Alpukat, kelapa muda, nangka, dan
+                                                santan/susu kental manis.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/kopi-joss.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Kopi Joss</span>
+                                            </h5>
+                                            <small class="fst-italic">Kopi unik asal Yogyakarta yang disajikan dengan
+                                                arang membara. Bahan: Kopi hitam tubruk, gula, dan arang kayu yang
+                                                dimasukkan ke dalam gelas.</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="img/es-oyen.jpg" alt=""
+                                            style="width: 200px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Es Oyen</span>
+                                            </h5>
+                                            <small class="fst-italic">Es campur khas Bandung Jawa Barat yang sangat
+                                                populer. Bahan: Alpukat, nangka, kelapa muda, pacar cina, dan susu
+                                                kental manis.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Katalog minuman End -->
+
+
+        <!-- Footer Start -->
+        <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container py-5">
+                <div class="row g-5">
+            </div>
+            <div class="container">
+                <div class="copyright">
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
